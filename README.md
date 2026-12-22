@@ -3,7 +3,7 @@
 **A-SCADA** turns any standard Android tablet, industrial panel, or budget Android TV box + touch monitor into a full-featured, offline-capable operator station for PLCs, ESP32 nodes, and edge controllers.
 
 ### 🚀 Download Free Evaluation Build (1 Project / 1 PLC / 6 Tags)
-👉 **[Download Latest APK from GitHub Releases](https://github.com/fotonelektrosistem-maker/A-SCADA-HMI#a-scada-hmi)**
+👉 **[Download Latest APK from GitHub Releases](https://github.com/fotonelektrosistem-maker/A-SCADA-HMI/releases/download/v1.0.0-free/app-release.apk)**
 
 ---
 
